@@ -7,6 +7,25 @@ doesn't give them the same advice.
 > ### 🏆 Built for **Hack2skill PromptWars Virtual · Challenge 6**
 > Solo entry · Generative AI for urban air quality and healthier daily choices.
 
+## 🎯 Vertical, approach and assumptions
+
+**Vertical:** Urban air quality and public health, helping families and
+communities in Indian cities cope with winter smog.
+
+**Approach and logic:** The app fetches a live reading, turns it into a CPCB
+AQI category, and gives Gemini that reading together with the user's city,
+persona, commute and purifier status. Safety rules per persona live in the
+versioned prompt, and every recommendation must say why it helps. Real data
+only: if the provider fails, the last real reading is shown as stale, and with
+no reading at all the app shows "no data" and generates no advice.
+
+**Assumptions:**
+- The nearest OpenAQ station within 10 km represents the user's city air
+- A reading is usable only with PM2.5 and PM10 observed in the last 48 hours
+- AQI categories are calculated from PM2.5 and PM10 using CPCB breakpoints
+- Six supported cities, chosen from an allowlist
+- The stale-reading cache is in memory and resets on restart
+- Advice is informational, not medical advice
 
 ## 💡 Why this exists
 
