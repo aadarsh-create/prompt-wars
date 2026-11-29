@@ -7,9 +7,8 @@ doesn't give them the same advice.
 > ### 🏆 Built for **Hack2skill PromptWars Virtual · Challenge 6**
 > Solo entry · Generative AI for urban air quality and healthier daily choices.
 
-[![Watch the demo](media/thumbnail.png)](media/demo.mp4)
+[![Watch the demo](media/thumbnail.png)](<video controls src="https://cdn.jsdelivr.net/gh/aadarsh-create/prompt-wars@main/media/demo.mp4" title="media/demo.mp4"></video>)
 
-▶️ Click the image to watch the 2-minute demo.
 
 ## 🎯 Vertical, approach and assumptions
 
